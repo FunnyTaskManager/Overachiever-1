@@ -1,7 +1,7 @@
-## Interface: 30300
+## Interface: 50400
 ## Title: Overachiever
 ## Version: 0.56
-## Author: Tuhljin
+## Author: Sirus
 ## Notes: |@Version: 2@|Tools and tweaks to make the lives of players seeking Achievements a little bit easier.
 ## SavedVariables: Overachiever_Settings, Overachiever_CharVars_Default
 ## SavedVariablesPerCharacter: Overachiever_CharVars, Overachiever_CharVars_Consumed
