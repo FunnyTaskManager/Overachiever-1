@@ -1,8 +1,9 @@
 ## Interface: 50400
+## X-SIRUS-VERSION: 1
 ## Title: Overachiever - Tabs
 ## Version: 0.56
 ## Author: Sirus
-## Notes: |@Version: 2@|Achievement frame tabs module.
+## Notes: Achievement frame tabs module.
 ## LoadOnDemand: 1
 ## LoadWith: Blizzard_AchievementUI
 ## Dependencies: Overachiever
